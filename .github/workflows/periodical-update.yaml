@@ -5,7 +5,7 @@ on:
     branches: [ master ]
   workflow_dispatch:
   schedule:
-    - cron: '30 2 * * *'
+    - cron: '30 2 */3 * *'
 
 # ============================================================
 # 防止多个 Workflow 同时更新 release 分支
